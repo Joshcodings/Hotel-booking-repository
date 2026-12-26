@@ -17,12 +17,12 @@ The dataset contains bookings made at a city hotel and a resort hotel. It includ
 
 ##  Key Insights
 
-- **Monthly Trends:** Peak bookings occur between July and August.
-- **Cancellations:** Higher lead time increases cancellation probability.
-- **Top Guest Countries:** Portugal, United Kingdom, and France are top origins.
-- **Repeated Guests:** Very few guests are repeat customers.
--  **Room Allocation:** There are frequent mismatches between reserved and assigned rooms.
-- **Revenue Trends:** City hotel generates higher average daily revenue.
+- Monthly Trends:Peak bookings occur between July and August.
+- Cancellations: Higher lead time increases cancellation probability.
+- Top Guest Countries:** Portugal, United Kingdom, and France are top origins.
+- Repeated Guests:** Very few guests are repeat customers.
+- Room Allocation:** There are frequent mismatches between reserved and assigned rooms.
+- Revenue Trends:** City hotel generates higher average daily revenue.
 
 ## 📈 Visualizations
 
@@ -34,7 +34,7 @@ The dataset contains bookings made at a city hotel and a resort hotel. It includ
 ## Tools Used
 
 - Python
-- Pandas, NumPy
+- Pandas,NumPy
 - Matplotlib, Seaborn
 - Jupyter Notebook
 - Git & GitHub
