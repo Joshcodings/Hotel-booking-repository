@@ -33,11 +33,11 @@ The dataset contains bookings made at a city hotel and a resort hotel. It includ
 
 ## Tools Used
 
-- Python
-- Pandas,NumPy
-- Matplotlib, Seaborn
-- Jupyter Notebook
-- Git & GitHub
+- Python.
+- Pandas,NumPy.
+- Matplotlib, Seaborn.
+- Jupyter Notebook.
+- Git & GitHub.
 
 ## Project Structure
 
