@@ -6,14 +6,14 @@ This project explores a real-world hotel booking dataset to uncover trends in ca
 
 The dataset contains bookings made at a city hotel and a resort hotel. It includes detailed features like:
 
-- Arrival dates (year, month, day)
-- Length of stay (weekend vs weekday nights)
-- Number of adults, children, and babies
-- Booking source (agent, company, country)
-- Room preferences vs assigned rooms
-- Cancellation status
-- Revenue-related details (ADR - Average Daily Rate)
-- Special requests and parking spaces
+- Arrival dates (year, month, day).
+- Length of stay (weekend vs weekday nights).
+- Number of adults, children, and babies.
+- Booking source (agent, company, country).
+- Room preferences vs assigned rooms.
+- Cancellation status.
+- Revenue-related details (ADR - Average Daily Rate).
+- Special requests and parking spaces.
 
 ##  Key Insights
 
