@@ -26,8 +26,8 @@ The dataset contains bookings made at a city hotel and a resort hotel. It includ
 
 ## 📈 Visualizations
 
-- Line plots for monthly booking trends
-- Pie charts showing country distribution and cancellation ratios
+- Line plots for monthly booking trends.
+- Pie charts showing country distribution and cancellation ratios.
 - Bar plots comparing guest types, room types, and special requests
 - Heatmaps for correlations
 
